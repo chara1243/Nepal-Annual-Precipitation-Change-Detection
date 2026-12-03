@@ -1,0 +1,20 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter
+*.checkpoint.ipynb
+
+# Environment
+.env
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.log
+
+# Generated outputs
+outputs/
