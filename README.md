@@ -96,4 +96,4 @@ This workflow supports precipitation variability analysis, hydroclimatic researc
 
 ## 10. Author
 
-Developed for geospatial and hydroclimatic analysis of Nepal using open-source Python tools and satellite-derived precipitation data.
+Charan Bhattarai
