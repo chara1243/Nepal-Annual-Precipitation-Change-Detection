@@ -1,0 +1,9 @@
+
+earthengine-api
+geemap
+xee
+xarray
+numpy
+matplotlib
+pandas
+netcdf4
